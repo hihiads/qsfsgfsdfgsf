@@ -1,0 +1,224 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #0a0a0a, #020202);
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+header {
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    border-bottom: 1px solid #111;
+}
+
+.logo {
+    font-size: 28px;
+    color: #00ffcc;
+    text-shadow: 0 0 10px #00ffcc;
+}
+
+/* NAV */
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #aaa;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00ffcc;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 140px 20px;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.9), #0a0a0a),
+                url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 65px;
+    text-shadow: 0 0 25px #00ffcc;
+}
+
+.hero p {
+    margin: 20px 0;
+    color: #bbb;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 14px 25px;
+    background: #00ffcc;
+    color: black;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 1px solid #00ffcc;
+    color: #00ffcc;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 20px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    background: #0a0a0a;
+    position: relative;
+}
+
+/* glow line */
+section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 200px;
+    height: 2px;
+    background: #00ffcc;
+    transform: translateX(-50%);
+    opacity: 0.3;
+}
+
+/* alternate sections */
+section:nth-of-type(even) {
+    background: #070707;
+}
+
+/* GRID */
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 12px;
+    width: 260px;
+    transition: 0.3s;
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(8px);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #00ffcc;
+}
+
+/* ABOUT */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.stats h3 {
+    color: #00ffcc;
+}
+
+/* GUIDE */
+.step {
+    margin: 20px auto;
+    max-width: 500px;
+    background: rgba(255,255,255,0.05);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* FAQ */
+.faq p {
+    margin: 10px auto;
+    max-width: 600px;
+    background: rgba(255,255,255,0.05);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+input, textarea {
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    background: #111;
+    color: white;
+}
+
+button {
+    padding: 12px;
+    background: #00ffcc;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+}
+
+/* FOOTER */
+.footer {
+    background: #000;
+    padding: 50px 20px;
+    border-top: 1px solid #111;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.footer a {
+    display: block;
+    color: #aaa;
+    margin: 5px 0;
+}
+
+.footer a:hover {
+    color: #00ffcc;
+}
+
+.copy {
+    text-align: center;
+    margin-top: 20px;
+    opacity: 0.5;
+}
